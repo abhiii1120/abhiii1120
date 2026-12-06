@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/room.svg" width="100%" alt="Abhinay's pixel studio" />
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 <sub>My desk: a night window, the latest commits scrolling on the monitor, a shelf of languages I use, and a very sleepy cat.</sub>
 
