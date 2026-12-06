@@ -1,15 +1,8 @@
 <div align="center">
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<img src="assets/room.svg" width="100%" alt="Abhinay's pixel studio" />
 
 <sub>My desk: a night window, the latest commits scrolling on the monitor, a shelf of languages I use, and a very sleepy cat.</sub>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/abhinay-mhatre-33b5b9285/">LinkedIn</a> ·
-<a href="https://reactportfolio-alpha-blue.vercel.app">Portfolio</a> ·
-<a href="https://leetcode.com/u/abhinaymhatre1234/">LeetCode</a> ·
-<a href="mailto:abhinaymhatre1234@gmail.com">Email</a>
 
 </div>
 
@@ -26,15 +19,24 @@ Full-stack developer from Navi Mumbai with 1+ year of experience. I design inter
 - ☁️ Deploying with Docker, Kubernetes and AWS
 - 🧩 200+ LeetCode problems solved
 
-<img src="assets/h-projects.svg" width="100%" alt="Projects" />
+## What I'm building
 
-<p align="center">
-<a href="https://github.com/abhiii1120/auren"><img src="assets/auren.svg" width="49%" alt="Auren: AI web app builder and cloud IDE" /></a>
-<a href="https://github.com/abhiii1120/cove"><img src="assets/cove.svg" width="49%" alt="Cove: full-stack AI chat assistant" /></a>
-</p>
-
-**Auren** is an AI app builder where an agent writes and edits Next.js apps from prompts. Each project runs in its own Kubernetes pod with a browser editor and live preview.
-**Cove** is an AI chat assistant with streaming replies, web search, long-term memory and document RAG. It's [live on AWS](https://dp4hn060trygb.cloudfront.net/).
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>⚡ <a href="https://github.com/abhiii1120/auren">auren</a></h3>
+<p>AI web app builder and cloud IDE. An agent writes and edits Next.js apps from prompts, each project in its own Kubernetes pod.</p>
+<p><strong>Why it matters:</strong> shows microservices, Kubernetes, Redis, RabbitMQ and AWS working together in one product.</p>
+<p><a href="https://github.com/abhiii1120/auren">Explore project →</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>⚡ <a href="https://github.com/abhiii1120/cove">cove</a></h3>
+<p>Full-stack AI chat assistant with streaming replies, web search, long-term memory and document RAG.</p>
+<p><strong>Why it matters:</strong> a production-style AI app with secure login, deployed live on AWS ECS and CloudFront.</p>
+<p><a href="https://github.com/abhiii1120/cove">Explore project →</a> · <a href="https://dp4hn060trygb.cloudfront.net/">Live demo</a></p>
+</td>
+</tr>
+</table>
 
 <img src="assets/h-toolkit.svg" width="100%" alt="Toolkit" />
 
