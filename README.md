@@ -20,17 +20,34 @@ Full-stack developer from Navi Mumbai with 1+ year of experience. I design inter
 
 <img src="assets/h-built.svg" width="100%" alt="Three things I built" />
 
-<a href="https://github.com/abhiii1120/auren"><img src="assets/screens/auren.png" width="46%" align="middle" alt="Auren: AI web app builder" /></a><img src="assets/screens/auren.svg" width="50%" align="middle" alt="Auren: AI web app builder" />
+<table width="100%">
+<tr>
+<td width="60%" valign="middle"><a href="https://github.com/abhiii1120/auren"><img src="assets/screens/auren.png" width="100%" alt="Auren: AI web app builder" /></a></td>
+<td width="40%" valign="middle">
+<sub><code>CASE 01 · TYPESCRIPT</code></sub>
+<h3>auren</h3>
+<p>An AI agent builds Next.js apps from prompts, each project running in its own Kubernetes pod.</p>
+<p><sub>● Kubernetes · Redis · RabbitMQ · AWS</sub></p>
+<p><a href="https://github.com/abhiii1120/auren">View code →</a></p>
+</td>
+</tr>
+</table>
 
-<hr/>
-
-<a href="https://dp4hn060trygb.cloudfront.net/"><img src="assets/screens/cove.png" width="46%" align="middle" alt="Cove: AI chat assistant (live)" /></a><img src="assets/screens/cove.svg" width="50%" align="middle" alt="Cove: AI chat assistant (live)" />
-
-<hr/>
-
+<table width="100%">
+<tr>
+<td width="60%" valign="middle"><a href="https://dp4hn060trygb.cloudfront.net/"><img src="assets/screens/cove.png" width="100%" alt="Cove: AI chat assistant (live)" /></a></td>
+<td width="40%" valign="middle">
+<sub><code>CASE 02 · TYPESCRIPT</code></sub>
+<h3>cove</h3>
+<p>AI chat with web search, long-term memory and document RAG. Live on AWS.</p>
+<p><sub>● LangChain · Gemini · Docker · AWS</sub></p>
+<p><a href="https://dp4hn060trygb.cloudfront.net/">Live demo →</a> &nbsp;·&nbsp; <a href="https://github.com/abhiii1120/cove">View code →</a></p>
+</td>
+</tr>
+</table>
 
 <p align="center"><img src="assets/aquarium.svg" width="100%" alt="Aquarium of skills: each fish is a technology I use" /></p>
 
 <br/>
 
-<div align="center"><sub>Pixel art drawn by hand as plain SVG. No external services needed.</sub></div>
+<div align="center"><sub>Aquarium and cards drawn as plain SVG. No external services needed.</sub></div>
