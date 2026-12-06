@@ -2,12 +2,9 @@
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 <br/>
-<br/>
 <sub>Late night, one more commit. Blinds half open, soda on the desk, and a bug I swear I'll fix before sleeping.</sub>
-
 <br/>
 <br/>
-
 <p align="center"><img src="assets/about.svg" width="100%" alt="Abhinay Mhatre, full-stack developer" /></p>
 
 </div>
@@ -31,7 +28,7 @@ Full-stack developer from Navi Mumbai with 1+ year of experience. I design inter
 <h3>auren</h3>
 <p>An AI agent builds Next.js apps from prompts, each project running in its own Kubernetes pod.</p>
 <p><sub>● Kubernetes · Redis · RabbitMQ · AWS</sub></p>
-<p><a href="https://github.com/abhiii1120/auren">View code →</a></p>
+<p><a href="https://github.com/abhiii1120/auren"><img src="assets/btn-code.svg" height="36" alt="View code" /></a></p>
 </td>
 </tr>
 </table>
@@ -44,7 +41,7 @@ Full-stack developer from Navi Mumbai with 1+ year of experience. I design inter
 <h3>cove</h3>
 <p>AI chat with web search, long-term memory and document RAG. Live on AWS.</p>
 <p><sub>● LangChain · Gemini · Docker · AWS</sub></p>
-<p><a href="https://dp4hn060trygb.cloudfront.net/">Live demo →</a> &nbsp;·&nbsp; <a href="https://github.com/abhiii1120/cove">View code →</a></p>
+<p><a href="https://dp4hn060trygb.cloudfront.net/"><img src="assets/btn-live.svg" height="36" alt="Live demo" /></a>&nbsp;&nbsp;<a href="https://github.com/abhiii1120/cove"><img src="assets/btn-code.svg" height="36" alt="View code" /></a></p>
 </td>
 </tr>
 </table>
