@@ -1,8 +1,11 @@
 <div align="center">
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<br/>
+<br/>
 <sub>Late night, one more commit. Blinds half open, soda on the desk, and a bug I swear I'll fix before sleeping.</sub>
 
+<br/>
 <br/>
 
 <p align="center"><img src="assets/about.svg" width="100%" alt="Abhinay Mhatre, full-stack developer" /></p>
