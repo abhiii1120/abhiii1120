@@ -41,7 +41,7 @@ Full-stack developer from Navi Mumbai with 1+ year of experience. I design inter
 <h3>cove</h3>
 <p>AI chat with web search, long-term memory and document RAG. Live on AWS.</p>
 <p><sub>● LangChain · Gemini · Docker · AWS</sub></p>
-<p><a href="https://dp4hn060trygb.cloudfront.net/"><img src="assets/btn-live.svg" height="36" alt="Live demo" /></a>&nbsp;&nbsp;<a href="https://github.com/abhiii1120/cove"><img src="assets/btn-code.svg" height="36" alt="View code" /></a></p>
+<p><a href="https://d2aaxsplomle8o.cloudfront.net/"><img src="assets/btn-live.svg" height="36" alt="Live demo" /></a>&nbsp;&nbsp;<a href="https://github.com/abhiii1120/cove"><img src="assets/btn-code.svg" height="36" alt="View code" /></a></p>
 </td>
 </tr>
 </table>
