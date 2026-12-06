@@ -4,18 +4,9 @@
 
 <sub>My desk: a night window, the latest commits scrolling on the monitor, a shelf of languages I use, and a very sleepy cat.</sub>
 
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/abhinay-mhatre-33b5b9285/">LinkedIn</a> ·
-<a href="https://reactportfolio-alpha-blue.vercel.app">Portfolio</a> ·
-<a href="https://leetcode.com/u/abhinaymhatre1234/">LeetCode</a> ·
-<a href="mailto:abhinaymhatre1234@gmail.com">Email</a>
-
-</div>
-
 <br/>
 
-<p align="center"><img src="assets/hero.svg" width="100%" alt="Abhinay Mhatre, full-stack developer" /></p>
+<p align="center"><img src="assets/about.svg" width="100%" alt="Abhinay Mhatre, full-stack developer" /></p>
 
 ## About
 
@@ -36,17 +27,8 @@ Full-stack developer from Navi Mumbai with 1+ year of experience. I design inter
 
 <hr/>
 
-<sub>Code: <a href="https://github.com/abhiii1120/auren">Auren</a> · <a href="https://github.com/abhiii1120/cove">Cove</a></sub>
 
 <p align="center"><img src="assets/aquarium.svg" width="100%" alt="Aquarium of skills: each fish is a technology I use" /></p>
-
-| | |
-| :-- | :-- |
-| **Frontend** | React, Next.js, TypeScript, Redux, Tailwind CSS, Figma |
-| **Backend** | Node.js, Express, REST APIs, WebSockets |
-| **Data** | MongoDB, Redis, RabbitMQ |
-| **AI** | LangChain, LangGraph, Google Gemini, RAG |
-| **Cloud & DevOps** | AWS (ECS, ECR, EKS, S3, CloudFront), Docker, Kubernetes, GitHub Actions |
 
 <br/>
 
