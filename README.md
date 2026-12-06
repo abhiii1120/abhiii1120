@@ -28,15 +28,11 @@ Full-stack developer from Navi Mumbai with 1+ year of experience. I design inter
 
 <img src="assets/h-built.svg" width="100%" alt="Three things I built" />
 
-<a href="https://github.com/abhiii1120/auren"><img src="assets/screens/auren.png" width="46%" align="middle" alt="Auren: AI web app builder" /></a><img src="assets/case1-text.svg" width="50%" align="middle" alt="Auren: AI web app builder" />
+<a href="https://github.com/abhiii1120/auren"><img src="assets/screens/auren.png" width="46%" align="middle" alt="Auren: AI web app builder" /></a><img src="assets/screens/auren.svg" width="50%" align="middle" alt="Auren: AI web app builder" />
 
 <hr/>
 
-<a href="https://dp4hn060trygb.cloudfront.net/"><img src="assets/screens/cove.png" width="46%" align="middle" alt="Cove: AI chat assistant (live)" /></a><img src="assets/case2-text.svg" width="50%" align="middle" alt="Cove: AI chat assistant (live)" />
-
-<hr/>
-
-<a href="https://shopstreamline.netlify.app"><img src="assets/screens/shopstreamline.png" width="46%" align="middle" alt="ShopStreamline: MERN store (live)" /></a><img src="assets/case3-text.svg" width="50%" align="middle" alt="ShopStreamline: MERN store (live)" />
+<a href="https://dp4hn060trygb.cloudfront.net/"><img src="assets/screens/cove.png" width="46%" align="middle" alt="Cove: AI chat assistant (live)" /></a><img src="assets/screens/cove.svg" width="50%" align="middle" alt="Cove: AI chat assistant (live)" />
 
 <hr/>
 
