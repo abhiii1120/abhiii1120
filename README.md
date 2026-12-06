@@ -38,16 +38,6 @@ Full-stack developer from Navi Mumbai with 1+ year of experience. I design inter
 </tr>
 </table>
 
-<img src="assets/h-toolkit.svg" width="100%" alt="Toolkit" />
-
-| | |
-| :-- | :-- |
-| **Frontend** | React, Next.js, TypeScript, Redux, Tailwind CSS, Figma |
-| **Backend** | Node.js, Express, REST APIs, WebSockets |
-| **Data** | MongoDB, Redis, RabbitMQ |
-| **AI** | LangChain, LangGraph, Google Gemini, RAG |
-| **Cloud & DevOps** | AWS (ECS, ECR, EKS, S3, CloudFront), Docker, Kubernetes, GitHub Actions |
-
-<br/>
+<p align="center"><img src="assets/aquarium.svg" width="100%" alt="Aquarium of skills: each fish is a technology I use" /></p>
 
 <div align="center"><sub>Pixel art drawn by hand as plain SVG. No external services needed.</sub></div>
