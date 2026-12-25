@@ -22,7 +22,7 @@ Full-stack developer from Navi Mumbai with 1+ year of experience. I design inter
 
 <table width="100%">
 <tr>
-<td width="60%" valign="middle"><a href="https://github.com/abhiii1120/auren"><img src="assets/screens/auren.png" width="100%" alt="Auren: AI web app builder" /></a></td>
+<td width="60%" valign="middle"><a href="https://github.com/abhiii1120/auren"><img src="assets/screens/auren_laptop.jpg" width="100%" alt="Auren: AI web app builder" /></a></td>
 <td width="40%" valign="middle">
 <sub><code>CASE 01 · TYPESCRIPT</code></sub>
 <h3>auren</h3>
@@ -35,7 +35,7 @@ Full-stack developer from Navi Mumbai with 1+ year of experience. I design inter
 
 <table width="100%">
 <tr>
-<td width="60%" valign="middle"><a href="https://dp4hn060trygb.cloudfront.net/"><img src="assets/screens/cove.png" width="100%" alt="Cove: AI chat assistant (live)" /></a></td>
+<td width="60%" valign="middle"><a href="https://d2aaxsplomle8o.cloudfront.net/"><img src="assets/screens/cove_laptop.png" width="100%" alt="Cove: AI chat assistant (live)" /></a></td>
 <td width="40%" valign="middle">
 <sub><code>CASE 02 · TYPESCRIPT</code></sub>
 <h3>cove</h3>
